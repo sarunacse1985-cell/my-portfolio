@@ -449,4 +449,23 @@ footer a {
         margin-top: 5px;
     }
 }
+/* TEST RESUME SECTION */
+#resume {
+    display: block !important;
+    background: #263d5c !important;
+    min-height: 200px;
+}
 
+#resume .resume-buttons {
+    display: flex !important;
+    justify-content: center;
+    gap: 15px;
+}
+
+#resume .resume-action-btn {
+    display: inline-block !important;
+    background: red !important;
+    color: white !important;
+    padding: 15px 25px !important;
+    text-decoration: none !important;
+}
